@@ -1,0 +1,199 @@
+.sus-form {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+}
+
+.form-header {
+  margin-bottom: 28px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+}
+
+.form-header h2 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #1e5a96;
+}
+
+.form-instruction {
+  margin: 0;
+  font-size: 15px;
+  color: #666;
+}
+
+.system-name-group {
+  margin-bottom: 28px;
+}
+
+.system-name-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.system-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.system-input:focus {
+  outline: none;
+  border-color: #1e5a96;
+  box-shadow: 0 0 0 3px rgba(30, 90, 150, 0.1);
+}
+
+.error-message {
+  background: #fef3f2;
+  border-left: 4px solid #c0392b;
+  color: #c0392b;
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.questions-container {
+  margin-bottom: 28px;
+}
+
+.question-item {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.question-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.question-number {
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.likert-scale {
+  display: flex;
+  justify-content: space-around;
+  gap: 8px;
+  align-items: center;
+}
+
+.radio-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.radio-option input[type="radio"] {
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  background: white;
+  transition: all 0.2s;
+}
+
+.radio-option input[type="radio"]:hover {
+  border-color: #1e5a96;
+  box-shadow: 0 0 0 2px rgba(30, 90, 150, 0.1);
+}
+
+.radio-option input[type="radio"]:checked {
+  background: #1e5a96;
+  border-color: #1e5a96;
+  box-shadow: 0 0 0 3px rgba(30, 90, 150, 0.15);
+}
+
+.radio-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+}
+
+.form-footer {
+  border-top: 2px solid #f0f0f0;
+  padding-top: 24px;
+}
+
+.scale-legend {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn.enabled {
+  background: linear-gradient(135deg, #1e5a96 0%, #2d7bb0 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(30, 90, 150, 0.3);
+}
+
+.submit-btn.enabled:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(30, 90, 150, 0.4);
+}
+
+.submit-btn.enabled:active {
+  transform: translateY(0);
+}
+
+.submit-btn.disabled {
+  background: #e0e0e0;
+  color: #999;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .sus-form {
+    padding: 24px;
+  }
+
+  .form-header h2 {
+    font-size: 22px;
+  }
+
+  .likert-scale {
+    gap: 4px;
+  }
+
+  .radio-label {
+    font-size: 12px;
+  }
+
+  .question-number {
+    font-size: 14px;
+  }
+}
